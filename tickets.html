@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Билеты на стадион — WorldCup Bites</title>
+  <meta name="description" content="Открытые билеты на матчи Чемпионата мира: групповой этап, плей-офф и финал. Цены в долларах." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="logo">⚽</span>
+        <span>WorldCup<b>Bites</b></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="menu.html">Еда</a></li>
+        <li><a href="drinks.html">Напитки</a></li>
+        <li><a href="tickets.html" class="active">Билеты</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" data-open-cart>🛒 <span class="cart-count">0</span></button>
+        <button class="nav-toggle" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">🎟️ Билеты на стадион</span>
+      <h1>Открытые билеты на матчи</h1>
+      <p>Отдел открытых билетов: свежие места на групповой этап, плей-офф и финал. Добавляйте билет в корзину вместе с едой и напитками.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="filters">
+        <button class="filter-chip active" data-filter="all">Все матчи</button>
+        <button class="filter-chip" data-filter="group">Групповой этап</button>
+        <button class="filter-chip" data-filter="playoff">Плей-офф</button>
+        <button class="filter-chip" data-filter="final">Финал</button>
+      </div>
+
+      <div class="ticket-list">
+
+        <!-- Match 1 -->
+        <article class="card ticket" data-cat="group" style="display:grid;">
+          <div class="ticket-date">
+            <div class="d">11</div>
+            <div class="m">июня</div>
+            <div class="time">18:00</div>
+          </div>
+          <div class="ticket-main">
+            <div class="stage">Групповой этап · Группа A</div>
+            <div class="ticket-teams">
+              <span class="flag">🇧🇷</span> Бразилия <span class="vs">— против —</span> Хорватия <span class="flag">🇭🇷</span>
+            </div>
+            <div class="ticket-meta">
+              <span>🏟️ Стадион «Метрополитано»</span>
+              <span>📍 Сектор 112</span>
+              <span class="badge-open">Открыто</span>
+            </div>
+          </div>
+          <div class="ticket-buy">
+            <span class="price"><span class="cur">$</span>75.00</span>
+            <button class="btn btn--primary btn--sm" data-add data-id="tk-bra-cro" data-name="Билет: Бразилия — Хорватия" data-price="75.00" data-emoji="🎟️">Купить билет</button>
+          </div>
+        </article>
+
+        <!-- Match 2 -->
+        <article class="card ticket" data-cat="group" style="display:grid;">
+          <div class="ticket-date">
+            <div class="d">13</div>
+            <div class="m">июня</div>
+            <div class="time">21:00</div>
+          </div>
+          <div class="ticket-main">
+            <div class="stage">Групповой этап · Группа C</div>
+            <div class="ticket-teams">
+              <span class="flag">🇦🇷</span> Аргентина <span class="vs">— против —</span> Мексика <span class="flag">🇲🇽</span>
+            </div>
+            <div class="ticket-meta">
+              <span>🏟️ «Ацтека»</span>
+              <span>📍 Сектор 205</span>
+              <span class="badge-open badge-few">Мало мест</span>
+            </div>
+          </div>
+          <div class="ticket-buy">
+            <span class="price"><span class="cur">$</span>150.00</span>
+            <button class="btn btn--primary btn--sm" data-add data-id="tk-arg-mex" data-name="Билет: Аргентина — Мексика" data-price="150.00" data-emoji="🎟️">Купить билет</button>
+          </div>
+        </article>
+
+        <!-- Match 3 -->
+        <article class="card ticket" data-cat="group" style="display:grid;">
+          <div class="ticket-date">
+            <div class="d">16</div>
+            <div class="m">июня</div>
+            <div class="time">19:30</div>
+          </div>
+          <div class="ticket-main">
+            <div class="stage">Групповой этап · Группа E</div>
+            <div class="ticket-teams">
+              <span class="flag">🇪🇸</span> Испания <span class="vs">— против —</span> Германия <span class="flag">🇩🇪</span>
+            </div>
+            <div class="ticket-meta">
+              <span>🏟️ «МетЛайф»</span>
+              <span>📍 Сектор 118</span>
+              <span class="badge-open">Открыто</span>
+            </div>
+          </div>
+          <div class="ticket-buy">
+            <span class="price"><span class="cur">$</span>120.00</span>
+            <button class="btn btn--primary btn--sm" data-add data-id="tk-esp-ger" data-name="Билет: Испания — Германия" data-price="120.00" data-emoji="🎟️">Купить билет</button>
+          </div>
+        </article>
+
+        <!-- Match 4 -->
+        <article class="card ticket" data-cat="playoff" style="display:grid;">
+          <div class="ticket-date">
+            <div class="d">29</div>
+            <div class="m">июня</div>
+            <div class="time">21:00</div>
+          </div>
+          <div class="ticket-main">
+            <div class="stage">1/8 финала</div>
+            <div class="ticket-teams">
+              <span class="flag">🇫🇷</span> Франция <span class="vs">— против —</span> Победитель гр. B <span class="flag">🏳️</span>
+            </div>
+            <div class="ticket-meta">
+              <span>🏟️ «Роуз Боул»</span>
+              <span>📍 Сектор 220</span>
+              <span class="badge-open">Открыто</span>
+            </div>
+          </div>
+          <div class="ticket-buy">
+            <span class="price"><span class="cur">$</span>200.00</span>
+            <button class="btn btn--primary btn--sm" data-add data-id="tk-r16" data-name="Билет: 1/8 финала — Франция" data-price="200.00" data-emoji="🎟️">Купить билет</button>
+          </div>
+        </article>
+
+        <!-- Match 5 -->
+        <article class="card ticket" data-cat="playoff" style="display:grid;">
+          <div class="ticket-date">
+            <div class="d">04</div>
+            <div class="m">июля</div>
+            <div class="time">20:00</div>
+          </div>
+          <div class="ticket-main">
+            <div class="stage">Четвертьфинал</div>
+            <div class="ticket-teams">
+              <span class="flag">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span> Англия <span class="vs">— против —</span> Португалия <span class="flag">🇵🇹</span>
+            </div>
+            <div class="ticket-meta">
+              <span>🏟️ «АТ&amp;Т»</span>
+              <span>📍 Сектор 130</span>
+              <span class="badge-open badge-few">Мало мест</span>
+            </div>
+          </div>
+          <div class="ticket-buy">
+            <span class="price"><span class="cur">$</span>450.00</span>
+            <button class="btn btn--primary btn--sm" data-add data-id="tk-qf" data-name="Билет: Четвертьфинал — Англия — Португалия" data-price="450.00" data-emoji="🎟️">Купить билет</button>
+          </div>
+        </article>
+
+        <!-- Match 6 -->
+        <article class="card ticket" data-cat="playoff" style="display:grid;">
+          <div class="ticket-date">
+            <div class="d">08</div>
+            <div class="m">июля</div>
+            <div class="time">21:00</div>
+          </div>
+          <div class="ticket-main">
+            <div class="stage">Полуфинал</div>
+            <div class="ticket-teams">
+              <span class="flag">🏳️</span> Победитель ЧФ 1 <span class="vs">— против —</span> Победитель ЧФ 2 <span class="flag">🏳️</span>
+            </div>
+            <div class="ticket-meta">
+              <span>🏟️ «МетЛайф»</span>
+              <span>📍 Сектор 108</span>
+              <span class="badge-open">Открыто</span>
+            </div>
+          </div>
+          <div class="ticket-buy">
+            <span class="price"><span class="cur">$</span>600.00</span>
+            <button class="btn btn--primary btn--sm" data-add data-id="tk-sf" data-name="Билет: Полуфинал" data-price="600.00" data-emoji="🎟️">Купить билет</button>
+          </div>
+        </article>
+
+        <!-- Final -->
+        <article class="card ticket" data-cat="final" style="display:grid;">
+          <div class="ticket-date">
+            <div class="d">19</div>
+            <div class="m">июля</div>
+            <div class="time">20:00</div>
+          </div>
+          <div class="ticket-main">
+            <div class="stage">🏆 Финал</div>
+            <div class="ticket-teams">
+              <span class="flag">🏳️</span> Финалист 1 <span class="vs">— против —</span> Финалист 2 <span class="flag">🏳️</span>
+            </div>
+            <div class="ticket-meta">
+              <span>🏟️ «МетЛайф»</span>
+              <span>📍 Сектор 115</span>
+              <span class="badge-open badge-few">Последние места</span>
+            </div>
+          </div>
+          <div class="ticket-buy">
+            <span class="price"><span class="cur">$</span>950.00</span>
+            <button class="btn btn--primary btn--sm" data-add data-id="tk-final" data-name="Билет: ФИНАЛ ЧМ" data-price="950.00" data-emoji="🏆">Купить билет</button>
+          </div>
+        </article>
+
+        <!-- Fan zone -->
+        <article class="card ticket" data-cat="group" style="display:grid;">
+          <div class="ticket-date">
+            <div class="d">∞</div>
+            <div class="m">любой</div>
+            <div class="time">день</div>
+          </div>
+          <div class="ticket-main">
+            <div class="stage">Фан-зона</div>
+            <div class="ticket-teams">
+              <span class="flag">🎉</span> Стоячие места · общий вход
+            </div>
+            <div class="ticket-meta">
+              <span>🏟️ Все стадионы</span>
+              <span>📍 Фан-трибуна</span>
+              <span class="badge-open">Открыто</span>
+            </div>
+          </div>
+          <div class="ticket-buy">
+            <span class="price"><span class="cur">$</span>50.00</span>
+            <button class="btn btn--primary btn--sm" data-add data-id="tk-fanzone" data-name="Билет: Фан-зона" data-price="50.00" data-emoji="🎟️">Купить билет</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="cta-band" style="margin-top:44px;">
+        <h2>Не нашли нужный матч? 🔎</h2>
+        <p>Оставьте заявку — мы подберём открытые билеты на любой матч Чемпионата мира и сообщим, как только появятся места.</p>
+        <a href="contacts.html" class="btn btn--amber">Оставить заявку</a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand"><span class="logo">⚽</span><span>WorldCup<b style="color:#8ee6b8">Bites</b></span></div>
+          <p>Еда, напитки и открытые билеты на матчи Чемпионата мира. Всё для идеального матч-дня.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Меню</h4>
+          <a href="menu.html">Еда</a>
+          <a href="drinks.html">Напитки</a>
+          <a href="tickets.html">Билеты</a>
+        </div>
+        <div class="footer-col">
+          <h4>Компания</h4>
+          <a href="index.html">О нас</a>
+          <a href="contacts.html">Контакты</a>
+          <a href="tickets.html">Стадионы</a>
+        </div>
+        <div class="footer-col">
+          <h4>Поддержка</h4>
+          <a href="contacts.html">Помощь</a>
+          <a href="contacts.html">Доставка</a>
+          <a href="contacts.html">Возврат</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 WorldCup Bites. Все права защищены.</span>
+        <span>Сделано для болельщиков ⚽</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Корзина">
+    <div class="drawer-head">
+      <h3>Ваша корзина 🛒</h3>
+      <button class="drawer-close" id="drawerClose" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot">
+      <div class="drawer-total"><span>Итого:</span><span class="cur" id="cartTotal">$0.00</span></div>
+      <button class="btn btn--primary btn--block" id="checkoutBtn">Оформить заказ</button>
+    </div>
+  </aside>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

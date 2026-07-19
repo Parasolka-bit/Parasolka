@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WorldCup Bites — еда, напитки и билеты на ЧМ мира</title>
+  <meta name="description" content="Еда, напитки и открытые билеты на матчи Чемпионата мира. Заказывайте онлайн, цены в долларах, доставка прямо на стадион." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="logo">⚽</span>
+        <span>WorldCup<b>Bites</b></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Главная</a></li>
+        <li><a href="menu.html">Еда</a></li>
+        <li><a href="drinks.html">Напитки</a></li>
+        <li><a href="tickets.html">Билеты</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" data-open-cart>
+          🛒 <span class="cart-count">0</span>
+        </button>
+        <button class="nav-toggle" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="hero-badge">⚽ Официальный кейтеринг ЧМ мира</span>
+        <h1>Вкус большого футбола — <em>прямо на трибуне</em></h1>
+        <p class="lead">
+          Заказывайте любимую еду и напитки к матчу и берите открытые билеты
+          на стадион — всё в одном месте. Цены в долларах, доставка к вашему месту.
+        </p>
+        <div class="hero-cta">
+          <a href="menu.html" class="btn btn--primary">Смотреть меню →</a>
+          <a href="tickets.html" class="btn btn--ghost">Билеты на стадион</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>48</b><span>команд</span></div>
+          <div class="stat"><b>16</b><span>городов</span></div>
+          <div class="stat"><b>24/7</b><span>доставка</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="art-float">от $2.00</div>
+        <div class="art-emoji">🍔🥤</div>
+        <div class="art-grid">
+          <div class="art-cell"><div class="e">🌭</div><div class="t">Хот-доги</div></div>
+          <div class="art-cell"><div class="e">🍕</div><div class="t">Пицца</div></div>
+          <div class="art-cell"><div class="e">🍟</div><div class="t">Снеки</div></div>
+          <div class="art-cell"><div class="e">🍺</div><div class="t">Напитки</div></div>
+          <div class="art-cell"><div class="e">🎟️</div><div class="t">Билеты</div></div>
+          <div class="art-cell"><div class="e">🏟️</div><div class="t">Стадион</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="features">
+        <div class="feature">
+          <div class="ic">⚡</div>
+          <h3>Быстро к месту</h3>
+          <p>Доставим заказ прямо к вашему сектору за 15 минут.</p>
+        </div>
+        <div class="feature">
+          <div class="ic">💵</div>
+          <h3>Цены в долларах</h3>
+          <p>Прозрачные цены без скрытых комиссий и наценок.</p>
+        </div>
+        <div class="feature">
+          <div class="ic">🎟️</div>
+          <h3>Открытые билеты</h3>
+          <p>Свежие места на матчи группового этапа и плей-офф.</p>
+        </div>
+        <div class="feature">
+          <div class="ic">🥗</div>
+          <h3>Свежие продукты</h3>
+          <p>Готовим на фуд-кортах стадиона прямо перед подачей.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular items -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Хиты матч-дня</span>
+        <h2>Популярные позиции</h2>
+        <p>То, что болельщики заказывают чаще всего. Добавляйте в корзину в один клик.</p>
+      </div>
+      <div class="product-grid">
+
+        <article class="card">
+          <div class="card-media">🌭</div>
+          <div class="card-body">
+            <span class="card-tag">Еда</span>
+            <h3>Хот-дог «Чемпион»</h3>
+            <p class="desc">Сочная колбаска, свежая булочка и три соуса на выбор.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>6.50</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="hotdog"
+                data-name="Хот-дог «Чемпион»" data-price="6.50" data-emoji="🌭">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">🍔</div>
+          <div class="card-body">
+            <span class="card-tag">Еда</span>
+            <h3>Бургер «Гол»</h3>
+            <p class="desc">Двойная говяжья котлета, чеддер и хрустящий бекон.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>9.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="burger"
+                data-name="Бургер «Гол»" data-price="9.00" data-emoji="🍔">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">🍺</div>
+          <div class="card-body">
+            <span class="card-tag">Напитки</span>
+            <h3>Пиво разливное 0.5</h3>
+            <p class="desc">Холодное светлое пиво — идеальный спутник матча.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>6.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="beer"
+                data-name="Пиво разливное 0.5" data-price="6.00" data-emoji="🍺">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">🎟️</div>
+          <div class="card-body">
+            <span class="card-tag">Билет</span>
+            <h3>Фан-зона (стоячие)</h3>
+            <p class="desc">Открытый билет в фан-зону — атмосфера в самом центре.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>50.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="ticket-fanzone"
+                data-name="Билет: Фан-зона" data-price="50.00" data-emoji="🎟️">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div style="text-align:center; margin-top:34px;">
+        <a href="menu.html" class="btn btn--ghost">Всё меню еды →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="cta-band">
+        <h2>Готовы к матчу? 🏟️</h2>
+        <p>Соберите заказ из еды и напитков, добавьте билет на стадион — и наслаждайтесь игрой без очередей.</p>
+        <a href="tickets.html" class="btn btn--amber">Выбрать билеты</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand"><span class="logo">⚽</span><span>WorldCup<b style="color:#8ee6b8">Bites</b></span></div>
+          <p>Еда, напитки и открытые билеты на матчи Чемпионата мира. Всё для идеального матч-дня.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Меню</h4>
+          <a href="menu.html">Еда</a>
+          <a href="drinks.html">Напитки</a>
+          <a href="tickets.html">Билеты</a>
+        </div>
+        <div class="footer-col">
+          <h4>Компания</h4>
+          <a href="index.html">О нас</a>
+          <a href="contacts.html">Контакты</a>
+          <a href="tickets.html">Стадионы</a>
+        </div>
+        <div class="footer-col">
+          <h4>Поддержка</h4>
+          <a href="contacts.html">Помощь</a>
+          <a href="contacts.html">Доставка</a>
+          <a href="contacts.html">Возврат</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 WorldCup Bites. Все права защищены.</span>
+        <span>Сделано для болельщиков ⚽</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Корзина">
+    <div class="drawer-head">
+      <h3>Ваша корзина 🛒</h3>
+      <button class="drawer-close" id="drawerClose" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot">
+      <div class="drawer-total"><span>Итого:</span><span class="cur" id="cartTotal">$0.00</span></div>
+      <button class="btn btn--primary btn--block" id="checkoutBtn">Оформить заказ</button>
+    </div>
+  </aside>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

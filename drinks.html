@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Напитки — WorldCup Bites</title>
+  <meta name="description" content="Напитки на матчи Чемпионата мира: пиво, лимонады, кофе, соки и вода. Цены в долларах." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="logo">⚽</span>
+        <span>WorldCup<b>Bites</b></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="menu.html">Еда</a></li>
+        <li><a href="drinks.html" class="active">Напитки</a></li>
+        <li><a href="tickets.html">Билеты</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" data-open-cart>🛒 <span class="cart-count">0</span></button>
+        <button class="nav-toggle" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">🥤 Напитки</span>
+      <h1>Освежающие напитки</h1>
+      <p>Холодное пиво, свежие лимонады, кофе и вода — чтобы поддержать любимую команду с комфортом.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="filters">
+        <button class="filter-chip active" data-filter="all">Всё</button>
+        <button class="filter-chip" data-filter="cold">Холодные</button>
+        <button class="filter-chip" data-filter="hot">Горячие</button>
+        <button class="filter-chip" data-filter="alco">Алкогольные</button>
+        <button class="filter-chip" data-filter="soft">Безалкогольные</button>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="card" data-cat="cold soft">
+          <div class="card-media">🥤</div>
+          <div class="card-body">
+            <span class="card-tag">Холодные</span>
+            <h3>Кока-Кола 0.5</h3>
+            <p class="desc">Классическая охлаждённая газировка в бутылке 0.5 л.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>3.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="cola" data-name="Кока-Кола 0.5" data-price="3.00" data-emoji="🥤">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cold alco">
+          <div class="card-media">🍺</div>
+          <div class="card-body">
+            <span class="card-tag">Алкогольные</span>
+            <h3>Пиво разливное 0.5</h3>
+            <p class="desc">Холодное светлое пиво — идеальный спутник матча. 18+</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>6.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="beer" data-name="Пиво разливное 0.5" data-price="6.00" data-emoji="🍺">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cold soft">
+          <div class="card-media">💧</div>
+          <div class="card-body">
+            <span class="card-tag">Холодные</span>
+            <h3>Вода 0.5</h3>
+            <p class="desc">Негазированная питьевая вода, охлаждённая.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>2.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="water" data-name="Вода 0.5" data-price="2.00" data-emoji="💧">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cold soft">
+          <div class="card-media">🧃</div>
+          <div class="card-body">
+            <span class="card-tag">Холодные</span>
+            <h3>Сок апельсиновый</h3>
+            <p class="desc">Свежевыжатый апельсиновый сок, стакан 0.4 л.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>3.50</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="juice" data-name="Сок апельсиновый" data-price="3.50" data-emoji="🧃">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cold soft">
+          <div class="card-media">🥤</div>
+          <div class="card-body">
+            <span class="card-tag">Холодные</span>
+            <h3>Энергетик</h3>
+            <p class="desc">Заряд бодрости на все 90 минут и добавленное время.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>4.50</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="energy" data-name="Энергетик" data-price="4.50" data-emoji="🥤">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hot soft">
+          <div class="card-media">☕</div>
+          <div class="card-body">
+            <span class="card-tag">Горячие</span>
+            <h3>Капучино</h3>
+            <p class="desc">Ароматный кофе с нежной молочной пенкой.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>4.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="cappuccino" data-name="Капучино" data-price="4.00" data-emoji="☕">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cold soft">
+          <div class="card-media">🍋</div>
+          <div class="card-body">
+            <span class="card-tag">Холодные</span>
+            <h3>Домашний лимонад</h3>
+            <p class="desc">Освежающий лимонад с мятой и льдом.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>3.50</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="lemonade" data-name="Домашний лимонад" data-price="3.50" data-emoji="🍋">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hot soft">
+          <div class="card-media">🍵</div>
+          <div class="card-body">
+            <span class="card-tag">Горячие</span>
+            <h3>Чай</h3>
+            <p class="desc">Чёрный или зелёный чай на выбор, стакан 0.3 л.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>2.50</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="tea" data-name="Чай" data-price="2.50" data-emoji="🍵">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cold soft">
+          <div class="card-media">🥛</div>
+          <div class="card-body">
+            <span class="card-tag">Холодные</span>
+            <h3>Молочный коктейль</h3>
+            <p class="desc">Густой коктейль: ваниль, шоколад или клубника.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>5.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="milkshake" data-name="Молочный коктейль" data-price="5.00" data-emoji="🥛">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hot soft">
+          <div class="card-media">🍫</div>
+          <div class="card-body">
+            <span class="card-tag">Горячие</span>
+            <h3>Горячий шоколад</h3>
+            <p class="desc">Насыщенный горячий шоколад со взбитыми сливками.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>4.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="hotchoco" data-name="Горячий шоколад" data-price="4.00" data-emoji="🍫">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cold alco">
+          <div class="card-media">🍷</div>
+          <div class="card-body">
+            <span class="card-tag">Алкогольные</span>
+            <h3>Бокал вина</h3>
+            <p class="desc">Красное или белое вино, бокал 0.15 л. 18+</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>7.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="wine" data-name="Бокал вина" data-price="7.00" data-emoji="🍷">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cold soft">
+          <div class="card-media">🧊</div>
+          <div class="card-body">
+            <span class="card-tag">Холодные</span>
+            <h3>Айс-ти</h3>
+            <p class="desc">Холодный чай с лимоном и льдом, 0.5 л.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>3.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="icetea" data-name="Айс-ти" data-price="3.00" data-emoji="🧊">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand"><span class="logo">⚽</span><span>WorldCup<b style="color:#8ee6b8">Bites</b></span></div>
+          <p>Еда, напитки и открытые билеты на матчи Чемпионата мира. Всё для идеального матч-дня.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Меню</h4>
+          <a href="menu.html">Еда</a>
+          <a href="drinks.html">Напитки</a>
+          <a href="tickets.html">Билеты</a>
+        </div>
+        <div class="footer-col">
+          <h4>Компания</h4>
+          <a href="index.html">О нас</a>
+          <a href="contacts.html">Контакты</a>
+          <a href="tickets.html">Стадионы</a>
+        </div>
+        <div class="footer-col">
+          <h4>Поддержка</h4>
+          <a href="contacts.html">Помощь</a>
+          <a href="contacts.html">Доставка</a>
+          <a href="contacts.html">Возврат</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 WorldCup Bites. Все права защищены.</span>
+        <span>Сделано для болельщиков ⚽</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Корзина">
+    <div class="drawer-head">
+      <h3>Ваша корзина 🛒</h3>
+      <button class="drawer-close" id="drawerClose" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot">
+      <div class="drawer-total"><span>Итого:</span><span class="cur" id="cartTotal">$0.00</span></div>
+      <button class="btn btn--primary btn--block" id="checkoutBtn">Оформить заказ</button>
+    </div>
+  </aside>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

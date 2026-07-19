@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Контакты — WorldCup Bites</title>
+  <meta name="description" content="Свяжитесь с WorldCup Bites: поддержка, доставка на стадион и заявки на билеты." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="logo">⚽</span>
+        <span>WorldCup<b>Bites</b></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="menu.html">Еда</a></li>
+        <li><a href="drinks.html">Напитки</a></li>
+        <li><a href="tickets.html">Билеты</a></li>
+        <li><a href="contacts.html" class="active">Контакты</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" data-open-cart>🛒 <span class="cart-count">0</span></button>
+        <button class="nav-toggle" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">✉️ Контакты</span>
+      <h1>Свяжитесь с нами</h1>
+      <p>Вопросы по заказу, доставке на стадион или билетам? Напишите нам — ответим в течение 15 минут в дни матчей.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container two-col">
+
+      <div>
+        <ul class="info-list">
+          <li>
+            <span class="ic">📞</span>
+            <div>
+              <h4>Телефон</h4>
+              <p>+1 (800) 555-0199 · ежедневно 08:00–23:00</p>
+            </div>
+          </li>
+          <li>
+            <span class="ic">✉️</span>
+            <div>
+              <h4>Email</h4>
+              <p>hello@worldcupbites.com</p>
+            </div>
+          </li>
+          <li>
+            <span class="ic">🏟️</span>
+            <div>
+              <h4>Точки на стадионах</h4>
+              <p>Фуд-корты у секторов 100–230 на всех аренах турнира.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ic">🚚</span>
+            <div>
+              <h4>Доставка к месту</h4>
+              <p>Приносим заказ прямо к вашему сектору за 15 минут.</p>
+            </div>
+          </li>
+          <li>
+            <span class="ic">🎟️</span>
+            <div>
+              <h4>Заявки на билеты</h4>
+              <p>Подбираем открытые билеты на любой матч под ваш запрос.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="form-card">
+        <h2 style="margin-bottom:6px; font-size:1.4rem;">Напишите нам</h2>
+        <p style="color:var(--ink-soft); margin-bottom:22px; font-size:0.95rem;">Заполните форму — и мы свяжемся с вами.</p>
+        <form id="contactForm" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Имя</label>
+              <input id="name" name="name" type="text" placeholder="Ваше имя" required />
+            </div>
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" type="tel" placeholder="+1 ..." required />
+            </div>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="topic">Тема</label>
+            <select id="topic" name="topic">
+              <option>Заказ еды и напитков</option>
+              <option>Билеты на стадион</option>
+              <option>Доставка к сектору</option>
+              <option>Другое</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="4" placeholder="Чем можем помочь?"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">Отправить сообщение</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand"><span class="logo">⚽</span><span>WorldCup<b style="color:#8ee6b8">Bites</b></span></div>
+          <p>Еда, напитки и открытые билеты на матчи Чемпионата мира. Всё для идеального матч-дня.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Меню</h4>
+          <a href="menu.html">Еда</a>
+          <a href="drinks.html">Напитки</a>
+          <a href="tickets.html">Билеты</a>
+        </div>
+        <div class="footer-col">
+          <h4>Компания</h4>
+          <a href="index.html">О нас</a>
+          <a href="contacts.html">Контакты</a>
+          <a href="tickets.html">Стадионы</a>
+        </div>
+        <div class="footer-col">
+          <h4>Поддержка</h4>
+          <a href="contacts.html">Помощь</a>
+          <a href="contacts.html">Доставка</a>
+          <a href="contacts.html">Возврат</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 WorldCup Bites. Все права защищены.</span>
+        <span>Сделано для болельщиков ⚽</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Корзина">
+    <div class="drawer-head">
+      <h3>Ваша корзина 🛒</h3>
+      <button class="drawer-close" id="drawerClose" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot">
+      <div class="drawer-total"><span>Итого:</span><span class="cur" id="cartTotal">$0.00</span></div>
+      <button class="btn btn--primary btn--block" id="checkoutBtn">Оформить заказ</button>
+    </div>
+  </aside>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

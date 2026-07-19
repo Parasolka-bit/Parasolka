@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Еда — WorldCup Bites</title>
+  <meta name="description" content="Меню еды на матчи Чемпионата мира: бургеры, хот-доги, пицца, снеки. Цены в долларах." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚽</text></svg>" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="logo">⚽</span>
+        <span>WorldCup<b>Bites</b></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="menu.html" class="active">Еда</a></li>
+        <li><a href="drinks.html">Напитки</a></li>
+        <li><a href="tickets.html">Билеты</a></li>
+        <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" data-open-cart>🛒 <span class="cart-count">0</span></button>
+        <button class="nav-toggle" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">🍔 Меню</span>
+      <h1>Еда на матч-день</h1>
+      <p>От классических хот-догов до сытных бургеров. Выбирайте, добавляйте в корзину и получайте заказ прямо на трибуну.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="filters">
+        <button class="filter-chip active" data-filter="all">Всё</button>
+        <button class="filter-chip" data-filter="burgers">Бургеры</button>
+        <button class="filter-chip" data-filter="snacks">Снеки</button>
+        <button class="filter-chip" data-filter="hot">Горячее</button>
+        <button class="filter-chip" data-filter="veg">Вегетарианское</button>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="card" data-cat="hot">
+          <div class="card-media">🌭</div>
+          <div class="card-body">
+            <span class="card-tag">Горячее</span>
+            <h3>Хот-дог «Чемпион»</h3>
+            <p class="desc">Сочная колбаска, свежая булочка и три соуса на выбор.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>6.50</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="hotdog" data-name="Хот-дог «Чемпион»" data-price="6.50" data-emoji="🌭">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="burgers">
+          <div class="card-media">🍔</div>
+          <div class="card-body">
+            <span class="card-tag">Бургеры</span>
+            <h3>Бургер «Гол»</h3>
+            <p class="desc">Двойная говяжья котлета, чеддер и хрустящий бекон.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>9.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="burger" data-name="Бургер «Гол»" data-price="9.00" data-emoji="🍔">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="burgers">
+          <div class="card-media">🍔</div>
+          <div class="card-body">
+            <span class="card-tag">Бургеры</span>
+            <h3>Чикен-бургер «Пас»</h3>
+            <p class="desc">Хрустящее куриное филе, салат и медово-горчичный соус.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>8.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="chickenburger" data-name="Чикен-бургер «Пас»" data-price="8.00" data-emoji="🍔">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hot veg">
+          <div class="card-media">🍕</div>
+          <div class="card-body">
+            <span class="card-tag">Горячее</span>
+            <h3>Пицца «Пенальти» (кусок)</h3>
+            <p class="desc">Большой кусок пиццы Маргарита с тянущимся сыром.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>5.50</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="pizza" data-name="Пицца «Пенальти»" data-price="5.50" data-emoji="🍕">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="snacks">
+          <div class="card-media">🍗</div>
+          <div class="card-body">
+            <span class="card-tag">Снеки</span>
+            <h3>Наггетсы (8 шт.)</h3>
+            <p class="desc">Золотистые куриные наггетсы с соусом барбекю.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>7.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="nuggets" data-name="Наггетсы (8 шт.)" data-price="7.00" data-emoji="🍗">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="snacks veg">
+          <div class="card-media">🍟</div>
+          <div class="card-body">
+            <span class="card-tag">Снеки</span>
+            <h3>Картофель фри</h3>
+            <p class="desc">Хрустящий картофель фри с морской солью.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>4.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="fries" data-name="Картофель фри" data-price="4.00" data-emoji="🍟">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="snacks veg">
+          <div class="card-media">🧀</div>
+          <div class="card-body">
+            <span class="card-tag">Снеки</span>
+            <h3>Начос с сыром</h3>
+            <p class="desc">Кукурузные чипсы с горячим сырным соусом и халапеньо.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>6.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="nachos" data-name="Начос с сыром" data-price="6.00" data-emoji="🧀">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hot">
+          <div class="card-media">🥪</div>
+          <div class="card-body">
+            <span class="card-tag">Горячее</span>
+            <h3>Клубный сэндвич</h3>
+            <p class="desc">Курица, бекон, помидор и яйцо в поджаренном хлебе.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>8.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="sandwich" data-name="Клубный сэндвич" data-price="8.00" data-emoji="🥪">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="snacks veg">
+          <div class="card-media">🍿</div>
+          <div class="card-body">
+            <span class="card-tag">Снеки</span>
+            <h3>Попкорн (большой)</h3>
+            <p class="desc">Свежий солёный попкорн в большом ведёрке.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>5.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="popcorn" data-name="Попкорн (большой)" data-price="5.00" data-emoji="🍿">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hot veg">
+          <div class="card-media">🫓</div>
+          <div class="card-body">
+            <span class="card-tag">Горячее</span>
+            <h3>Хачапури</h3>
+            <p class="desc">Горячая лепёшка с расплавленным сыром внутри.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>7.50</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="khachapuri" data-name="Хачапури" data-price="7.50" data-emoji="🫓">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hot">
+          <div class="card-media">🍗</div>
+          <div class="card-body">
+            <span class="card-tag">Горячее</span>
+            <h3>Крылышки BBQ (10 шт.)</h3>
+            <p class="desc">Куриные крылышки в остром соусе барбекю.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>10.00</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="wings" data-name="Крылышки BBQ (10 шт.)" data-price="10.00" data-emoji="🍗">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="snacks veg">
+          <div class="card-media">🥨</div>
+          <div class="card-body">
+            <span class="card-tag">Снеки</span>
+            <h3>Крендель</h3>
+            <p class="desc">Тёплый солёный крендель — классика стадиона.</p>
+            <div class="card-foot">
+              <span class="price"><span class="cur">$</span>3.50</span>
+              <button class="btn btn--primary btn--sm" data-add data-id="pretzel" data-name="Крендель" data-price="3.50" data-emoji="🥨">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand"><span class="logo">⚽</span><span>WorldCup<b style="color:#8ee6b8">Bites</b></span></div>
+          <p>Еда, напитки и открытые билеты на матчи Чемпионата мира. Всё для идеального матч-дня.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Меню</h4>
+          <a href="menu.html">Еда</a>
+          <a href="drinks.html">Напитки</a>
+          <a href="tickets.html">Билеты</a>
+        </div>
+        <div class="footer-col">
+          <h4>Компания</h4>
+          <a href="index.html">О нас</a>
+          <a href="contacts.html">Контакты</a>
+          <a href="tickets.html">Стадионы</a>
+        </div>
+        <div class="footer-col">
+          <h4>Поддержка</h4>
+          <a href="contacts.html">Помощь</a>
+          <a href="contacts.html">Доставка</a>
+          <a href="contacts.html">Возврат</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 WorldCup Bites. Все права защищены.</span>
+        <span>Сделано для болельщиков ⚽</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Корзина">
+    <div class="drawer-head">
+      <h3>Ваша корзина 🛒</h3>
+      <button class="drawer-close" id="drawerClose" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="drawer-body" id="cartBody"></div>
+    <div class="drawer-foot">
+      <div class="drawer-total"><span>Итого:</span><span class="cur" id="cartTotal">$0.00</span></div>
+      <button class="btn btn--primary btn--block" id="checkoutBtn">Оформить заказ</button>
+    </div>
+  </aside>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
